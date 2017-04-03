@@ -1,3 +1,2 @@
 ### Info
-
-[[ one | page ]]
+* [[ one | page ]]
