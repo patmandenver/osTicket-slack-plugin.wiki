@@ -17,3 +17,6 @@ Welcome to the osTicket-slack-plugin wiki!
 :interrobang:
 ***
 
+:octocat: 
+:godmode: 
+:trollface: 
