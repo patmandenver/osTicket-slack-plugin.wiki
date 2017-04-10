@@ -1,10 +1,19 @@
 Welcome to the osTicket-slack-plugin wiki!
 
 
-:smile:
-:interrobang:
-:bangbang:
+***
+:smile: 
+:small_airplane:
+:small_blue_diamond:
+:heart:
+:ghost:
+:us:
+:one:
+:two:
+:arrow_right_hook:
 :white_check_mark:
 :x:
-:signal_strength:
-:ghost:
+:bangbang:
+:interrobang:
+***
+
